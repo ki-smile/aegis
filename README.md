@@ -1,7 +1,7 @@
 <!-- Badges -->
 ![License](https://img.shields.io/badge/license-KI--SMAILE-blue)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-![DOI](https://img.shields.io/badge/DOI-10.XXXX%2FPLACEHOLDER-green)
+[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41746--026--03290--1-blue)](https://doi.org/10.1038/s41746-026-03290-1)
 
 # AEGIS: AI/ML Evaluation and Governance Infrastructure for Safety
 
@@ -41,9 +41,12 @@ jupyter notebook notebooks/AEGIS_Sepsis_Physionet_standalone.ipynb
   author  = {Afdideh, Fardin and Astaraki, Mehdi and Seoane, Fernando
              and Abtahi, Farhad},
   year    = {2026},
-  journal = {},
-  doi     = {10.XXXX/PLACEHOLDER},
-  url     = {https://ki-smile.github.io/aegis}
+  journal = {npj Digital Medicine},
+  volume  = {9},
+  number  = {1},
+  pages   = {789},
+  doi     = {10.1038/s41746-026-03290-1},
+  url     = {https://doi.org/10.1038/s41746-026-03290-1}
 }
 ```
 
